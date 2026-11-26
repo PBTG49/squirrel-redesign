@@ -2,7 +2,7 @@
 window.SQUIRREL_BRAND = {
   name: 'Squirrel Education',
   // Logo per theme: an image path/URL (e.g. 'logos/logo-dark.png'), or '' to show the 🐿️ placeholder.
-  logo: { dark: 'logos/logo-dark.png', white: 'logos/logo-white.png', colourful: 'logos/logo-colour.png' },
+  logo: { dark: 'logo-dark.png', white: 'logo-white.png', colourful: 'logo-colour.png' },
   // Links to the FULL documents. Empty = onboarding says "link not set yet".
   links: { terms: '', privacy: '' },
   // true = people must tick "I agree" in onboarding. Turn on once the full documents are linked above.
