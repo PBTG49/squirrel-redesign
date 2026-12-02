@@ -91,3 +91,4 @@ html[data-theme=dark] .av{filter:grayscale(1)}
 #nav #sw,#nav #lo{display:block}#nav #lo{margin-top:auto}}
 @media(min-width:1400px){:root{--mw:1040px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+html[data-theme=dark] .lg img{filter:none;mix-blend-mode:screen}
